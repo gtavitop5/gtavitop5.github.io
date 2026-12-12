@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gtavitop5.github.io/sitemap.xml
